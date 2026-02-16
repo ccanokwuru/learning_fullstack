@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+
+    <style>
+        .flexible-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            border: 2px solid black;
+            padding: 12px;
+            background-color: lightgray;
+        }
+
+        .box {
+            background-color: lightcoral;
+            border: 2px solid darkred;
+            padding: 20px;
+            text-align: center;
+            width: 200px;
+        }
+
+        .grow {
+            flex-grow: 2;
+        }
+
+        .shrink {
+            flex-shrink: 1;
+        }
+
+        .flex {
+            flex: 1 1 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="flexible-container">
+        <div class="box"> one</div>
+        <div class="box shrink"> two</div>
+        <div class="box"> three</div>
+        <div class="box flex"> four</div>
+        <div class="box grow"> five</div>
+        <div class="box shrink"> six</div>
+        <div class="box flex"> seven</div>
+        <div class="box"> eight</div>
+        <div class="box"> nine</div>
+        <div class="box grow"> ten</div>
+    </div>
+</body>
+
+</html>

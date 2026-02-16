@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- pseudo selector example   -->
+    <style>
+        summary::marker,
+        summary::-webkit-details-marker {
+            content: '';
+        }
+
+        summary {
+            cursor: pointer;
+            padding-left: 40px;
+            padding-right: 30px;
+            border-radius: 5px;
+            position: relative;
+            align-items: center;
+        }
+
+        summary::after {
+            content: ' 👇';
+            position: absolute;
+            margin: auto;
+            right: 10px;
+        }
+
+        summary::before {
+            content: ' �';
+            position: absolute;
+            margin: auto;
+            left: 10px;
+        }
+    </style>
+
+    <!-- display example -->
+    <style>
+        .displays div {
+            padding: 30px;
+            margin: 10px;
+            border: 1px solid black;
+        }
+
+        .block {
+            display: block;
+            background-color: lightcoral;
+        }
+
+        .inline {
+            display: inline;
+            background-color: lightblue;
+        }
+
+        .inline-block {
+            display: inline-block;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- pseudo selector example   -->
+    <details>
+        <summary>
+            This is a Summary of the below
+        </summary>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nobis ea ut quisquam. Officia, blanditiis tenetur?
+            Aliquam, quaerat, deleniti culpa id eius voluptates temporibus mollitia deserunt a dolor cupiditate sed
+            iusto.
+            Facilis minima quod, placeat dolore aliquam natus consequuntur? Quam exercitationem quo vel. Ut, dicta!
+            Quidem eveniet vero fugiat modi iste neque deleniti nemo quibusdam dignissimos laboriosam? Veritatis
+            praesentium est possimus.
+            Cupiditate exercitationem, similique officia dolores facere molestiae aliquam saepe, nulla facilis error,
+            veritatis dolorum voluptatibus. Est enim, autem velit, unde inventore nostrum facere corrupti doloribus,
+            magnam quae vero reiciendis quam?
+            Adipisci praesentium esse est, fuga cum deserunt repellat facilis rerum mollitia ab doloremque quo pariatur
+            fugit quasi impedit nesciunt itaque non error ipsa aperiam animi corrupti perferendis? Iste, officiis eum.
+            Nisi repellendus magnam esse tempora architecto cumque reprehenderit natus, laborum quibusdam aut dolore
+            sunt perferendis libero quod earum consectetur necessitatibus ex recusandae aliquam dolor illo obcaecati
+            minus facere iusto! Doloribus.
+            Dolores, odit illo? Deleniti consectetur in, quo vel delectus eos commodi! Alias, totam? Iusto
+            necessitatibus beatae repudiandae cumque ut quasi illo accusamus laboriosam, enim harum nihil placeat
+            perferendis ipsum aliquam?
+            Corporis consequuntur repudiandae magnam quisquam voluptate cum quibusdam. Aut consequuntur quaerat at sint
+            deserunt. Reiciendis cupiditate mollitia molestiae iusto dignissimos, quos quas veritatis soluta eum sunt
+            minus, in commodi? Itaque?
+            Vero, eos excepturi a eveniet quaerat sint ipsam laborum sit non error! Similique dolorum autem, deserunt
+            beatae ipsum neque maiores optio incidunt mollitia. Aspernatur non beatae aut amet sapiente inventore?
+            Facere ex consectetur delectus excepturi reiciendis possimus a id, nostrum tenetur exercitationem aspernatur
+            quae quos hic quasi et provident, molestias voluptas aliquam beatae assumenda esse doloremque numquam
+            asperiores temporibus! Voluptatibus.
+            Nostrum doloribus cupiditate perspiciatis repudiandae. Eaque odit sapiente nobis ipsum dolores atque
+            corporis rem aperiam quia, distinctio expedita. Reprehenderit delectus mollitia itaque quidem saepe officiis
+            blanditiis ea error provident cumque!</p>
+    </details>
+
+    <!-- display example -->
+    <div class="displays">
+        <div class="block">
+            block
+        </div>
+        <div class="inline">
+            inline
+        </div>
+        <div class="inline-block">
+            inline-block
+        </div>
+    </div>
+
+    <!-- slide -->
+    <div class="slide">
+        <div class="header">
+            <span class="square shape"></span>
+            <span class="circle shape"></span>
+        </div>
+        <div class="two-cols content">
+            <div class="col">
+                <img src="https://plus.unsplash.com/premium_photo-1683288662019-c92caea8276d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c29mdHdhcmUlMjBkZW1vfGVufDB8fDB8fHww"
+                    alt="" srcset="" width="100%" height="auto">
+            </div>
+            <div class="col">
+                <h2>Title</h2>
+                <ul>
+                    <li>Item 1</li>
+                    <li>Item 2</li>
+                    <li>Item 3</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- slide styles -->
+    <style>
+        .slide {
+            border: 1px solid black;
+        }
+
+        .slide .header {
+            margin-left: auto;
+            width: fit-content;
+
+        }
+
+        .slide .header .shape {
+            display: inline-block;
+            width: 75px;
+            height: 75px;
+            /*float: right;*/
+        }
+
+        .slide .header .square {
+            background-color: lightcoral;
+        }
+
+        .slide .header .circle {
+            background-color: lightblue;
+            border-radius: 2000%;
+        }
+
+        .slide .content {
+            padding: 20px;
+        }
+
+        .slide .content {
+            box-sizing: border-box;
+        }
+
+        .slide .content.two-cols .col {
+            display: inline-block;
+            width: 45%;
+            padding-left: 4px;
+            padding-right: 4px;
+        }
+    </style>
+</body>
+
+</html>

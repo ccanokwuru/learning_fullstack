@@ -1,0 +1,96 @@
+.carousel {
+  position: relative;
+  width: 400px;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* BASE ITEM STYLE */
+.carousel-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%) scale(0);
+  background: navy;
+  border-radius: 12px;
+  color: white;
+  font-size: 1.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+
+  transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+}
+
+/* ACTIVE SLIDE */
+.carousel-item.active {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+/* INDICATORS */
+.carousel-indicators {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  display: flex;
+  gap: 0.5rem;
+  transform: translateX(-50%);
+}
+
+.carousel-indicator {
+  width: 12px;
+  height: 12px;
+  background: #ffffff99;
+  border-radius: 200%;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease;
+  -webkit-border-radius: 200%;
+  -moz-border-radius: 200%;
+  -ms-border-radius: 200%;
+  -o-border-radius: 200%;
+}
+
+.carousel-indicator.active {
+  background: white;
+}
+
+/* NAV BUTTONS */
+.carousel-navigators {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.carousel-navigator {
+  pointer-events: all;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #ffffff88;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.carousel-navigator:hover {
+  background: white;
+}
